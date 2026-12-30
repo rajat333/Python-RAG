@@ -1,0 +1,25 @@
+{
+    "name": "John Doe",
+    "age": 30,
+    "city": "New York",
+    "email": "",
+    "phone": null,
+    "is_active": true,
+    "skills": [
+        "Python",
+        "JavaScript",
+        "SQL"
+    ],
+    "projects": [
+        {
+            "name": "Project A",
+            "description": "A sample project",
+            "status": "completed"
+        },
+        {
+            "name": "Project B",
+            "description": "Another sample project",
+            "status": "in progress"
+        }
+    ]
+}
